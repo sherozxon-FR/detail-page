@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+
+    <nav>
+        <a href="index.html" class="logo"> ecommerce </a>
+        <a href="cart.html" class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-item-count">7</span>
+        </a>
+
+    </nav>
+
+
+    <div class="cart">
+        <div class="cart-header">
+            <span>products</span>
+            <span>title </span>
+            <span>prise</span>
+            <span>quantity</span>
+            <span>total</span>
+            <span>remove</span>
+        </div>
+
+        <div class="cart-items">
+            <div class="cart-item">
+                <div class="product">
+                    <img src="./images/product1_green_1.jpg" alt="">
+                    <div class="item-detail">
+                        <p> Lorem ipsum dolor sit amet.</p>
+                        <div class="size-color-box">
+                            <span class="size"> size</span>
+                            <span class="color"> color</span>
+                        </div>
+                    </div>
+                </div>
+
+                <span class="price"> $100</span>
+                <div class="quantity"> <input type="number" value="1" min="1"></div>
+                <span class="total-price"> 100$</span>
+                <button class="remove">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </div>
+        </div>
+
+
+        <div class="cart-total">
+            <h3> cart total</h3>
+            <p> subtitle <span class="subtitle"> $ 0</span></p>
+            <p> delevry free <span> free</span></p>
+            <p> grand total <span class="grand-total "> $ 0</span></p>
+            <button class="btn"> proced to checkout</button>
+
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
